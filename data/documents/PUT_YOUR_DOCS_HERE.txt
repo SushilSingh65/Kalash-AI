@@ -1,0 +1,9 @@
+Put your documents here.
+Supported formats: .txt  .pdf  .md
+
+Example:
+  - physics_notes.pdf
+  - history_textbook.txt
+  - my_research.md
+
+Then run Kalash AI and ask questions about them!

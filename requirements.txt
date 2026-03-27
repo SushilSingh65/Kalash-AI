@@ -1,0 +1,35 @@
+# ============================================================
+# requirements.txt — Kalash AI Dependencies
+#
+# Install everything:
+#   pip install -r requirements.txt
+#
+# NOTE: transformers / peft / bitsandbytes are only needed
+# for Phase 5 fine-tuning. Skip them if you just want to run
+# the chatbot (Phases 1–4).
+# ============================================================
+
+# ── Core (required for all phases) ──────────────────────────
+requests
+
+# ── Phase 2: RAG ─────────────────────────────────────────────
+chromadb
+sentence-transformers
+pymupdf
+
+# ── Phase 3: Web UI + Tools ──────────────────────────────────
+streamlit
+duckduckgo-search
+
+# ── Phase 4: Multi-teacher APIs (optional) ───────────────────
+openai
+google-generativeai
+
+# ── Phase 5: Fine-tuning (optional, GPU recommended) ─────────
+# Uncomment these when you're ready to fine-tune:
+# torch
+# transformers
+# peft
+# datasets
+# accelerate
+# bitsandbytes
